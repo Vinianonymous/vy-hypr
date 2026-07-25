@@ -1,0 +1,103 @@
+/*
+HyDE provides xdg/share/fastfetch/presets/hyde/*.config.jsonc files for different layouts. 
+You can also create your own config.jsonc file in the same directory to create a custom theme. 
+
+To test HyDE's fastfetch theme, run:
+fastfetch --config hyde/*.jsonc
+
+*/
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "display": {
+    "separator": " : "
+  },
+  "modules": [
+  	"logo",
+  	{
+  		"type":"custom",
+  		"format":"Dance as if you want to win"	
+  	},
+    {
+      "type": "custom",
+      "format": "┌──────────────────────────────────────────────┐"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 OS",
+      "format": "{2}",
+      "keyColor": "red"
+    },
+    {
+      "type": "title",
+      "key": "",
+      "format": "{6} {7} {8} AKA the Coder"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel",
+      "format": "{2}",
+      "keyColor": "red"
+    },
+    {
+      "type": "packages",
+      "key": "󰏗 Packages",
+      "keyColor": "green"
+    },
+    {
+      "type": "display",
+      "key": "󰍹 Display",
+      "format": "{1}x{2} @ {3}Hz",
+      "keyColor": "green"
+    },
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "wm",
+      "key": "󱗃 WM",
+      "format": "{2}",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "cpu",
+      "format": "{1}",
+      "key": " CPU",
+      "keyColor": "blue"
+    },
+    {
+      "type": "gpu",
+      "format": "{1} {2}",
+      "key": "󰊴 GPU",
+      "keyColor": "blue"
+    },
+    {
+      "type": "memory",
+      "key": " Memory ",
+      "keyColor": "magenta"
+    },
+    {
+    	"type": "disk",
+    	"key": "⛁ Disk Usage",
+    	"format": "{1} / {2} ({3})"
+    },
+    {
+      "type": "disk",
+      "key": "󱦟 OS Age ",
+      "folders": "/",
+      "keyColor": "red",
+      "format": "{days} days"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime ",
+      "keyColor": "red"
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────────┘"
+    }
+  ]
+}

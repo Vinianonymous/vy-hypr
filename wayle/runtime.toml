@@ -1,0 +1,62 @@
+[general]
+font-sans = "Mononoki Nerd Font Mono"
+
+[bar]
+padding-ends = 0.30000001192092896
+bg = "transparent"
+background-opacity = 0
+
+[[bar.layout]]
+monitor = "*"
+show = true
+left = ["cava"]
+center = [
+    "systray",
+    "dashboard",
+    "idle-inhibit",
+    "clock",
+    "hyprland-workspaces",
+    "hyprsunset",
+    "bluetooth",
+    "network",
+    "battery",
+]
+right = []
+
+[styling]
+theming-monitor = "eDP-1"
+matugen-scheme = "expressive"
+matugen-contrast = 0.3639455782312926
+wallust-palette = "harddarkcomp"
+wallust-colorspace = "lab"
+pywal-saturation = 0.0
+
+[styling.palette]
+bg = "#5e5c64"
+surface = "#000000"
+elevated = "#5e5c64"
+fg = "#ffffff"
+fg-muted = "#ffffff"
+primary = "#ffffff"
+red = "#ffffff"
+yellow = "#ffffff"
+green = "#ffffff"
+blue = "#ffffff"
+
+[modules.cava]
+noise-reduction = 0.5374149659863946
+
+[modules.clock]
+format = "%a %b %d %I:%M:%S %p"
+dropdown-show-seconds = true
+
+[modules.weather]
+location = "Asuncion"
+
+[osd]
+position = "top"
+
+[[wallpaper.monitors]]
+name = ""
+fit-mode = "fill"
+wallpaper = ""
