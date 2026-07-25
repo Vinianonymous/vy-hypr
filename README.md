@@ -1,6 +1,8 @@
 # dotfiles
 
-Personal Linux desktop configuration for a **Hyprland** (Wayland compositor) setup, including window manager config, bar/shell theming, terminal shell, Neovim, and a system-info fetch tool.
+Personal Linux desktop configuration for a **Hyprland** (Wayland compositor) setup, including window manager config, bar/shell theming, terminal shell, Neovim, and a system-info fetch tool.v
+<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/ee5ac62d-3a58-424c-90fa-1a0880d24159" />
+
 
 ## Contents
 
